@@ -150,6 +150,7 @@ packages=(
   "ros-$distro-sas-operator-side-receiver"
   "ros-$distro-sas-patient-side-manager"
   "ros-$distro-sas-robot-kinematics-constrained-multiarm"
+  "ros-$distro-sas-robot-motion-planner"
 )
 
 if ((DRY_RUN)); then
